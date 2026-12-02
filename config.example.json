@@ -1,0 +1,37 @@
+{
+  "poll_interval_ms": 1500,
+  "restore_delay_ms": 2500,
+  "sdr_denylist": [
+    "WoW.exe",
+    "WowClassic.exe",
+    "WowB.exe",
+    "Warcraft III.exe",
+    "exefile.exe",
+    "X4.exe",
+    "DSPGAME.exe",
+    "shapez 2.exe",
+    "Against the Storm.exe",
+    "TheCrust-Win64-Shipping.exe",
+    "CivilizationVI.exe",
+    "CivilizationVI_DX12.exe",
+    "Frostpunk.exe",
+    "AvenColony.exe",
+    "AvenColony-Win64-Shipping.exe",
+    "BloonsTD6.exe",
+    "Rayman Legends.exe",
+    "PEAK.exe"
+  ],
+  "hdr_allowlist": [
+    "DOOMEternalx64vk.exe",
+    "DeathStranding.exe",
+    "gotg.exe",
+    "GWT.exe",
+    "NMS.exe",
+    "ES2-Win64-Shipping.exe"
+  ],
+  "osd_hook": {
+    "enabled": false,
+    "ahk_title_contains": "komorebi.ahk",
+    "message_id": 32772
+  }
+}

@@ -1,0 +1,15 @@
+# Binaries & build artifacts
+*.exe
+*.dll
+*.test
+dist/
+
+# Local user config overrides (keep config.example.json tracked)
+nitshift.json
+config.json
+
+# Editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
