@@ -90,16 +90,18 @@ Verified native-HDR titles that stay in Windows HDR (and never get dropped to SD
 
 | Game | Platform / Store | Executable |
 | :--- | :--- | :--- |
+| Cyberpunk 2077 | Steam | `Cyberpunk2077.exe` |
 | DOOM Eternal | Xbox / PC Game Pass | `DOOMEternalx64vk.exe` |
 | Death Stranding | Epic Games | `DeathStranding.exe` |
 | Marvel's Guardians of the Galaxy | Epic Games | `gotg.exe` |
 | Ghostwire: Tokyo | Epic Games | `GWT.exe` |
 | No Man's Sky | Xbox / PC Game Pass | `NMS.exe` |
+| Red Dead Redemption 2 | Steam | `RDR2.exe` |
 | EVERSPACE 2 | Steam | `ES2-Win64-Shipping.exe` |
 
 ### SDR-Only 3D Games Left in HDR *(RTX HDR Candidates)*
 
-Unlisted games stay in whatever display mode you are already using (HDR by default), allowing **NVIDIA RTX HDR** (with Windows Auto HDR disabled) to enhance atmospheric 3D titles such as *Batman: Arkham Knight*, *Ghostrunner*, *A Plague Tale: Innocence*, *The Outer Worlds*, *Fortnite*, and *Trackmania*. Move any title into `sdr_denylist` at any time if you prefer raw SDR for it.
+Unlisted games stay in whatever display mode you are already using (HDR by default), allowing **NVIDIA RTX HDR** (with Windows Auto HDR disabled) to enhance atmospheric 3D titles such as *Batman: Arkham Knight*, *Ghostrunner*, *Journey*, *A Plague Tale: Innocence*, *The Outer Worlds*, *Fortnite*, and *Trackmania*. Move any title into `sdr_denylist` at any time if you prefer raw SDR for it.
 
 ---
 

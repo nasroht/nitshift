@@ -61,11 +61,13 @@ func Default() Config {
 			"PEAK.exe",
 		},
 		HDRAllowlist: []string{
+			"Cyberpunk2077.exe",
 			"DOOMEternalx64vk.exe",
 			"DeathStranding.exe",
 			"gotg.exe",
 			"GWT.exe",
 			"NMS.exe",
+			"RDR2.exe",
 			"ES2-Win64-Shipping.exe",
 		},
 		OSDHook: OSDHookConfig{
